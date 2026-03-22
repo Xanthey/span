@@ -1,0 +1,11 @@
+# mpv IPC socket
+/tmp/span-mpv.sock
+
+# Runtime config / window position cache
+~/.config/span/
+
+# OS
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
