@@ -6,22 +6,24 @@
 
 ```
 ╔══════════════════════════════════════════════════════════════════╗
-║   B E L M O N T   L A B S                                       ║
-║   Stereo-Panel Amplification Nexus  ·  S.P.A.N.                 ║
+║   B E L M O N T   L A B S                                        ║
+║   Stereo-Panel Amplification Nexus  ·  S.P.A.N.                  ║
 ║                                                                  ║
-║   Spans YouTube video across multiple screens via mpv + yt-dlp  ║
+║   Spans YouTube video across multiple screens via mpv + yt-dlp   ║
 ║   Built-in remote control server — send URLs from your phone     ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-S.P.A.N. is a Python GUI frontend that lets you launch YouTube (and other yt-dlp-supported) streams through mpv with precise multi-monitor control — including spanning video across two screens as one seamless canvas. It also runs a local web server so you can send URLs wirelessly from your phone.
+S.P.A.N. is a Python GUI frontend that lets you launch YouTube (and other yt-dlp-supported) streams through mpv with precise multi-monitor control — including spanning video across two screens (or cheap outdoor projectors, in my needs-case) as one seamless canvas. It also runs a local web server so you can send URLs wirelessly from your phone.
+
+Currently there is a known issue with starting new streams while another stream is playing. It wants to start another stream rather than taking control from MPV and starting the new stream as intended. This is something that I am working on and if you have any ideas, feel free to let me know because my head hurts from hitting it on the desk.
 
 ---
 
 ## Features
 
-- **Multi-screen playback** — span video across two monitors, fullscreen on either, or windowed
-- **Stretch mode** — fill the full window/canvas with no black bars
+- **Multi-screen playback** — span video across multiple monitors, fullscreen on either, or windowed
+- **Stretch mode** — fill the full window/canvas with no black bars (no horizontal/vertical blank space)
 - **Quality selection** — Best, 1080p, 720p, 480p
 - **Built-in remote control** — phone-accessible web UI at `http://<your-ip>:8765` with URL history
 - **QR code** — scan from the app to open the remote on your phone instantly
