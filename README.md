@@ -19,7 +19,12 @@ S.P.A.N. is a Python GUI frontend that lets you launch YouTube (and other yt-dlp
 Currently there is a known issue with starting new streams while another stream is playing. It wants to start another stream rather than taking control from MPV and starting the new stream as intended. This is something that I am working on and if you have any ideas, feel free to let me know because my head hurts from hitting it on the desk.
 
 ---
-
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" valign="top"><b>Local UI</b><br><img src="readmefiles/gui.png" width="400" alt="GUI" /></td>
+    <td align="center" valign="top"><b>Mobile UI</b><br><img src="readmefiles/remote.png" width="400" alt="Remote" /></td>
+  </tr>
+</table>
 ## Features
 
 - **Multi-screen playback** — span video across multiple monitors, fullscreen on either, or windowed
